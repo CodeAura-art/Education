@@ -313,7 +313,9 @@ footer{
           <li>Saved scholarships sync</li>
         </ul>
       </div>
-      <button class="popup-cta" onclick="handlePayment()">Unlock for $7 →</button>
+      <a href="https://buy.stripe.com/dRm7sLfAW4XN2uL1Kx8EM02" target="_blank" style="text-decoration:none">
+        <button class="popup-cta">Unlock for $7 →</button>
+      </a>
       <span class="popup-skip" onclick="closePopup()">No thanks, I'll browse for free</span>
       <p class="popup-timer" id="popupTimer"></p>
     </div>
@@ -512,8 +514,7 @@ function closePopup() {
 }
 
 function handlePayment() {
-  // Replace with real payment link
-  alert('Redirecting to secure payment… Thank you for supporting Code Aura! 🎓');
+  window.open('https://buy.stripe.com/dRm7sLfAW4XN2uL1Kx8EM02', '_blank');
   closePopup();
 }
 
